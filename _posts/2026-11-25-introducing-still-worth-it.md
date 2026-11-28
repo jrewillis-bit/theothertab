@@ -7,8 +7,8 @@ tags: [long-term reviews, still worth it, digital ownership, second-hand technol
 series: "Still Worth It?"
 series_part: 0
 series_intro: true
-cover: /assets/images/still-worth-it.svg
-cover_alt: "Still Worth It? Real ownership, real experience"
+cover: /assets/images/still-worth-it-introduction.webp
+cover_alt: "A well-used laptop, analogue watch and brass key on a wooden workbench"
 ---
 
 Most reviews are written at the point when a product is at its most exciting. It has just come out of the box, everything is new and the next version hasn't yet appeared.
