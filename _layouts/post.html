@@ -4,7 +4,7 @@ layout: default
 <div class="reading-progress" aria-hidden="true"><span id="reading-progress-fill"></span></div><article class="article article-editorial">
 <div class="article-heading">
 <a class="back" href="{{ '/archive/' | relative_url }}">← All articles</a><p class="eyebrow">{{ page.category | escape }}</p><h1>{{ page.title | escape }}</h1>{% if page.description %}<p class="intro">{{ page.description | escape }}</p>{% endif %}<p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time> · {% assign words = content | strip_html | number_of_words %}{% assign mins = words | plus: 199 | divided_by: 200 | at_least: 1 %}{{ mins }} min read{% if page.last_modified_at %} · Updated {{ page.last_modified_at | date: '%-d %B %Y' }}{% endif %}</p>{% if page.series %}<p>Part of <a href="{% if page.series == 'Still Worth It?' %}/still-worth-it/{% else %}/series/?name={{ page.series | url_encode }}{% endif %}">{{ page.series | escape }}</a>{% if page.series_intro %} · Introduction{% elsif page.series_part %} · Part {{ page.series_part }}{% endif %}</p>{% endif %}</div>
-{% if page.cover %}<img class="article-cover" src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: '' | escape }}">{% endif %}<div class="article-controls">
+{% if page.cover %}<img class="article-cover{% if page.cover_portrait %} article-cover-portrait{% endif %}" src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: '' | escape }}">{% endif %}<div class="article-controls">
   <details class="article-preferences"><summary>Reading settings</summary><div class="reading-tools"><button type="button" id="font-smaller" aria-label="Decrease reading text size">A−</button><button type="button" id="font-larger" aria-label="Increase reading text size">A+</button><button type="button" id="font-reset">Reset text</button><button type="button" id="reading-focus" aria-pressed="false">Focus mode</button><span id="time-left" class="meta"></span></div></details>
   <details id="article-toc" hidden><summary>In this article</summary><ol></ol></details>
 </div>
@@ -20,6 +20,7 @@ layout: default
   .article-editorial .article-heading h1{font-size:clamp(32px,4.5vw,58px);line-height:1.08;text-wrap:balance;margin-block:.24em}
   .article-editorial .article-heading .intro{max-width:68ch;font-size:clamp(17px,2vw,21px);line-height:1.5;margin-block:.65em}
   .article-editorial .article-cover{max-height:none;height:auto;max-width:860px;margin:18px auto 14px;object-fit:contain}
+  .article-editorial .article-cover-portrait{aspect-ratio:16/9;object-fit:cover;object-position:center}
   .article-controls{display:flex;flex-wrap:wrap;gap:8px 18px}
   .article-controls details{min-width:0}
   .article-controls details[open]{flex-basis:100%}

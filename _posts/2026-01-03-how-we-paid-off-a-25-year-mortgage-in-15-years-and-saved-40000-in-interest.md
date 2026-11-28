@@ -5,8 +5,9 @@ category: "Personal Finance"
 description: "Paying off a mortgage early is one of the most powerful financial decisions a household can make — not because it’s glamorous, but because it quietly remov"
 tags: ["borrow","budgeting tips","financial independence","focus","life","money management","mortgage overpayments","personal finance","SIPP","UK savings"]
 featured: false
-cover: "/assets/images/decluttered-bytes/2026/01/file_000000005b5472439ec2263b59d9e647.png"
-cover_alt: "How We Paid Off a 25-Year Mortgage in 15 Years (and Saved £40,000 in Interest)"
+cover: "/assets/images/mortgage-house-key.webp"
+cover_alt: "A brass house key and wooden house-shaped fob on a slate-blue surface"
+cover_portrait: true
 ---
 
 <p>Paying off a mortgage early is one of the most powerful financial decisions a household can make — not because it’s glamorous, but because it quietly removes one of life’s biggest monthly pressures.<br><br>By fixing our mortgage twice at sub-2% interest rates, overpaying consistently, and reducing the term at every remortgage, we cleared a 25-year mortgage in just 15 years and avoided over £40,000 in interest payments.<br><br>This wasn’t luck or timing alone. It was the result of deliberate, repeatable personal finance habits that anyone can apply.<br><br><strong>Why Paying Off Your Mortgage Early Makes Sense</strong><br><br>When you overpay a mortgage, you’re doing more than reducing the balance — you’re cutting years of compound interest.<br><br>Key benefits of early mortgage repayment include:<br><br></p>
