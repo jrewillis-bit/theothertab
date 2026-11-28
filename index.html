@@ -3,9 +3,6 @@ layout: default
 title: Home
 ---
 <div class="edition-home">
-<header class="edition-intro">
-  <h1>Life beyond the main tab<span class="accent">.</span></h1>
-</header>
 {% assign featured_slugs = 'my-235-thinkpad-running-linux-mint|film-review-fico-my-stuff|the-hidden-cost-of-constant-notifications' | split: '|' %}
 {% assign featured_posts = '' | split: ',' %}
 {% for slug in featured_slugs %}
@@ -19,7 +16,7 @@ title: Home
 {% endfor %}
 {% if featured_posts.size > 0 %}
 <section class="edition-feature" aria-labelledby="featured-heading">
-<div class="edition-heading"><h2 id="featured-heading">Editor's picks</h2></div>
+<div class="edition-heading"><h1 id="featured-heading">Editor's picks</h1></div>
 <div class="edition-grid">
 {% for post in featured_posts %}
 <a class="edition-story {% if forloop.first %}edition-lead{% endif %}" href="{{ post.url | relative_url }}">
@@ -64,8 +61,8 @@ title: Home
 <style>
 .edition-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);margin:32px 0 16px;padding-bottom:10px}.edition-heading h2{margin:0;font-size:clamp(22px,3vw,30px)}.edition-grid{display:grid;grid-template-columns:1.65fr 1fr;gap:14px}.edition-story{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);background:var(--soft);min-width:0;transition:transform .2s,border-color .2s}.edition-story:hover{transform:translateY(-3px);border-color:var(--accent)}.edition-lead{grid-row:span 2}.edition-story img,.edition-placeholder{width:100%;aspect-ratio:2.4/1;object-fit:cover;display:block;background:var(--chrome)}.edition-lead img,.edition-lead .edition-placeholder{aspect-ratio:16/10}.edition-placeholder{display:grid;place-items:center;color:var(--accent);font-size:48px;background:linear-gradient(135deg,var(--soft),var(--chrome))}.edition-copy{padding:16px 20px;flex:1}.edition-copy .eyebrow{margin:0 0 8px}.edition-copy h3{font-size:clamp(20px,2.3vw,28px);line-height:1.15;letter-spacing:-.035em;margin:0 0 10px}.edition-lead .edition-copy{padding:24px}.edition-lead h3{font-size:clamp(28px,4vw,46px);line-height:1.05}.edition-copy p:not(.eyebrow){color:var(--muted);font-size:15px}.edition-home .section-head{margin-top:38px}.edition-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.edition-topics a{display:flex;align-items:center;gap:10px;padding:15px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none}.edition-topics a span{font:12px ui-monospace,monospace;color:var(--accent)}.edition-topics a span:last-child{margin-left:auto}.edition-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}.edition-links a{padding:18px;background:var(--soft);border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:8px}.edition-links strong{font-size:20px;letter-spacing:-.03em}.edition-links span{font-size:13px;color:var(--muted)}.edition-topics a:hover,.edition-links a:hover{border-color:var(--accent)}.edition-home .cover-placeholder{aspect-ratio:16/9;background:linear-gradient(135deg,var(--soft),var(--chrome));font-size:14px}.edition-home .cover-placeholder svg{width:45px;height:45px}.edition-home .entry h2{font-size:24px}@media(max-width:750px){.edition-grid{grid-template-columns:1fr 1fr}.edition-lead{grid-column:1/-1;grid-row:auto}.edition-topics,.edition-links{grid-template-columns:repeat(2,minmax(0,1fr))}.edition-copy{padding:12px}.edition-copy h3{font-size:19px}.edition-lead .edition-copy{padding:18px}}@media(max-width:420px){.edition-grid{grid-template-columns:1fr}.edition-topics{grid-template-columns:1fr}.edition-links a{padding:12px}}@media(prefers-reduced-motion:reduce){.edition-story{transition:none}.edition-story:hover{transform:none}}
 
-.edition-intro h1{font-size:clamp(21px,3vw,34px);line-height:1.15;letter-spacing:-.035em;margin:0}
-.edition-feature .edition-heading{margin-top:22px}
+.edition-feature .edition-heading{margin-top:0}
+.edition-feature h1{margin:0;font-size:clamp(22px,3vw,30px);letter-spacing:-.03em}
 .edition-story{border-radius:8px}
 .edition-story:not(.edition-lead){display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
 .edition-story:not(.edition-lead) :is(img,.edition-placeholder){height:100%;min-height:110px;aspect-ratio:auto}
