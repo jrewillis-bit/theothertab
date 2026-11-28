@@ -3,10 +3,10 @@ layout: post
 title: "Investing £5 Per Day: 131 Days In"
 category: "Personal Finance"
 description: "Back in February, I set myself a simple challenge. Instead of spending £5 on little things that are quickly forgotten, I would invest it every single day. "
-tags: ["Clutter","Compound Growth","Daily Investing","Declutter","decluttered bytes","financial independence","index funds","investing","Investing for Beginners","long term investing","minimalism","Money Habits","Passive Investing","personal finance","Saving Money","trading 212","Wealth Building"]
+tags: ["Clutter","Compound Growth","Daily Investing","Declutter","financial independence","index funds","investing","Investing for Beginners","long term investing","minimalism","Money Habits","Passive Investing","personal finance","Saving Money","trading 212","Wealth Building"]
 featured: false
 last_modified_at: 2026-11-25
-cover: "/assets/images/decluttered-bytes/2026/07/file_00000000f16471f4a61983eadc5bc2ac-colour.webp"
+cover: "/assets/images/article-media/2026/07/file_00000000f16471f4a61983eadc5bc2ac-colour.webp"
 cover_alt: "Investing £5 Per Day: 131 Days In"
 ---
 
@@ -18,7 +18,7 @@ No stock picking. No trying to predict the market. Just £5 a day into a global 
 
 It's now been <strong>131 days</strong>, so here's how it's going.
 
-<img src="/assets/images/decluttered-bytes/2026/07/screenshot_2026-07-04-17-56-44-513_com8776365921398695230.jpg" class="wp-image-531 alignnone size-full" width="1280" height="1082" data-temp-aztec-id="b266242e-4a50-4681-9d08-53b8bb586171">
+<img src="/assets/images/article-media/2026/07/screenshot_2026-07-04-17-56-44-513_com8776365921398695230.jpg" class="wp-image-531 alignnone size-full" width="1280" height="1082" data-temp-aztec-id="b266242e-4a50-4681-9d08-53b8bb586171">
 <h3>The numbers</h3>
 <ul>
 	<li><strong>Days invested:</strong> 131</li>
@@ -61,7 +61,7 @@ Trading 212 currently estimates the portfolio could be worth around <strong>£1,
 
 What I can control is continuing to invest every day.
 <h3>Final thoughts</h3>
-One of the themes of Decluttered Bytes is that meaningful change rarely comes from one huge decision.
+One of the themes of The Other Tab is that meaningful change rarely comes from one huge decision.
 
 It comes from lots of small ones.
 

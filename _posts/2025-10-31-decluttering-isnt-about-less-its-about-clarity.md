@@ -5,7 +5,7 @@ category: "Minimalism"
 description: "“The question of what you want to own is actually the question of how you want to live your life.” -Marie Kondo Introduction Decluttering is often seen as "
 tags: ["Clutter","decluttering","focus","life","simplicity"]
 featured: false
-cover: "/assets/images/decluttered-bytes/2025/10/530BB6C2-57CD-4E48-BF34-258CFA0899DB-colour.webp"
+cover: "/assets/images/article-media/2025/10/530BB6C2-57CD-4E48-BF34-258CFA0899DB-colour.webp"
 cover_alt: "Decluttering Isn’t About Less — It’s About Clarity"
 ---
 
@@ -147,4 +147,4 @@ cover_alt: "Decluttering Isn’t About Less — It’s About Clarity"
 
 
 
-<p>Subscribe to Decluttered Bytes for more reflections on mindful design, minimalism, and digital clarity.</p>
+<p>Subscribe to The Other Tab for more reflections on mindful design, minimalism, and digital clarity.</p>

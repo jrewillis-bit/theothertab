@@ -5,7 +5,7 @@ category: "Film & Media"
 description: "I didn’t expect a film about a Japanese toilet cleaner to linger with me for days afterwards. But Perfect Days did exactly that — not through drama or big "
 tags: ["Clutter","Declutter","decluttering","digital","Everyday minimalism","intentional","Japanese","perfect days"]
 featured: false
-cover: "/assets/images/decluttered-bytes/2025/12/100006052528129-colour.webp"
+cover: "/assets/images/article-media/2025/12/100006052528129-colour.webp"
 cover_alt: "Perfect Days: A Reminder That Less Can Be Enough"
 ---
 
@@ -13,4 +13,4 @@ cover_alt: "Perfect Days: A Reminder That Less Can Be Enough"
 
 
 
-<p>Here’s a Decluttered Bytes–style closing section you can drop straight in at the end:<br><br><strong>Perfect Days isn’t asking us to live smaller lives — it’s asking us to live less cluttered ones.</strong><br><br>Not every routine needs improving.<br>Not every moment needs capturing.<br>Not every gap needs filling.<br><br>Sometimes decluttering isn’t about removing objects, but about removing the pressure to constantly optimise ourselves. Keeping the parts of life that quietly work. Letting repetition be enough.<br><br>If there’s one thing worth taking from this film, it’s this:<br>a good day doesn’t have to be remarkable to be meaningful.<br><br>And maybe the most valuable thing we can declutter is the idea that more is always better.</p>
+<p><strong>Perfect Days isn’t asking us to live smaller lives — it’s asking us to live less cluttered ones.</strong><br><br>Not every routine needs improving.<br>Not every moment needs capturing.<br>Not every gap needs filling.<br><br>Sometimes decluttering isn’t about removing objects, but about removing the pressure to constantly optimise ourselves. Keeping the parts of life that quietly work. Letting repetition be enough.<br><br>If there’s one thing worth taking from this film, it’s this:<br>a good day doesn’t have to be remarkable to be meaningful.<br><br>And maybe the most valuable thing we can declutter is the idea that more is always better.</p>
