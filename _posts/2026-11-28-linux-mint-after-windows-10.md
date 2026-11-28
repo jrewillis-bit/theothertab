@@ -5,9 +5,9 @@ category: Technology
 description: "Linux Mint can keep a capable PC in service after Windows 10. The appeal goes beyond a free download. It gives you a desktop that asks less of your hardware, your attention and your data."
 tags: [linux, linux-mint, windows, privacy]
 featured: false
+cover: https://linuxmint.com/pictures/screenshots/zena/cinnamon.png
+cover_alt: "Linux Mint 22.3 Cinnamon desktop with application windows and a bottom panel"
 ---
-![Linux Mint 22.3 Cinnamon desktop with application windows and a bottom panel](https://linuxmint.com/pictures/screenshots/zena/cinnamon.png)
-
 *Linux Mint 22.3 “Zena”, Cinnamon edition. The panel and application menu will feel familiar to Windows users. [Screenshot by Linux Mint](https://linuxmint.com/rel_zena_cinnamon_whatsnew.php)*
 
 On 14 October 2025, regular support ended for Windows 10. A laptop that was good enough for email, spreadsheets and a dozen browser tabs on Monday could do all those things on Wednesday. What changed was Microsoft’s commitment to maintain the software. Eligible home PCs can get a temporary reprieve through Extended Security Updates, which Microsoft now says can protect them through 12 October 2027. That buys time to decide what you want the next few years of using your own computer to look like. [Microsoft’s Windows 10 support notice](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text)
