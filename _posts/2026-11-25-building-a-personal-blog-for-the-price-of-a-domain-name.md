@@ -5,8 +5,8 @@ category: Technology
 description: "How I built The Other Tab with GitHub Pages, Jekyll and a few free tools, and why having an independent corner of the internet matters."
 tags: [blog, simplicity, GitHub Pages, Jekyll, digital minimalism]
 featured: true
-cover: /assets/images/building-a-blog.svg
-cover_alt: "Illustration of a browser window with a personal blog, code and a simple publishing workflow"
+cover: /assets/images/the-other-tab-homepage.jpg
+cover_alt: "The Other Tab homepage in dark mode, showing the masthead and Editor’s picks"
 ---
 
 There is something appealing about having a small corner of the internet that belongs to you. Somewhere to write about whatever interests you, without worrying about an algorithm, a posting schedule or whether everything fits into a particular niche.
