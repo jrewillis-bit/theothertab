@@ -6,7 +6,7 @@ description: "Back in February, I set myself a simple challenge. Instead of spen
 tags: ["Clutter","Compound Growth","Daily Investing","Declutter","decluttered bytes","financial independence","index funds","investing","Investing for Beginners","long term investing","minimalism","Money Habits","Passive Investing","personal finance","Saving Money","trading 212","Wealth Building"]
 featured: false
 last_modified_at: 2026-11-25
-cover: "/assets/images/decluttered-bytes/2026/07/file_00000000f16471f4a61983eadc5bc2ac.png"
+cover: "/assets/images/decluttered-bytes/2026/07/file_00000000f16471f4a61983eadc5bc2ac-colour.webp"
 cover_alt: "Investing £5 Per Day: 131 Days In"
 ---
 

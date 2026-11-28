@@ -5,7 +5,7 @@ category: "Film & Media"
 description: "FICO – My Stuff is a quietly unsettling documentary that turns its lens on something most of us rarely question: why we own what we own. At first glance, t"
 tags: ["attention and identity","Clutter","consumerism","documentary film","film review","intentional living","life","materialism","minimalism","modern life","ownership","personal possessions","slow living"]
 featured: false
-cover: "/assets/images/decluttered-bytes/2026/01/1000061440.jpg"
+cover: "/assets/images/decluttered-bytes/2026/01/1000061440-colour.webp"
 cover_alt: "Film review: \"Fico : My Stuff:"
 ---
 
