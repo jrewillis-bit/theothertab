@@ -50,9 +50,15 @@ The blog is deliberately lightweight, without advertising or external fonts.
 - **Kindle Unlimited:** Reading.
 - **Microsoft 365:** The tools I use professionally in education.
 
-## Photography and gaming
+## Photography
 
-I'll add more details about my equipment and favourite tools as this page develops.
+I enjoy both film and digital photography. Film offers a slower, more deliberate approach, and I develop my own black-and-white film at home.
+
+- **Fujifilm X-T100:** APS-C mirrorless digital camera.
+- **Sony A7 III:** Full-frame mirrorless digital camera.
+- **Black-and-white film:** Shooting and developing my own film.
+
+You can find some of my photography in the [gallery](/gallery/).
 
 This is a personal list, not a sponsored buying guide. I tend to favour practical tools, open-source software and refurbished hardware where they offer the best value.
 
