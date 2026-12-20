@@ -5,6 +5,8 @@ category: Technology
 description: "My experience upgrading from Linux Mint 22.3 to 27, and why a refreshingly uneventful upgrade says so much about the Linux desktop."
 tags: [linux, linux-mint, cinnamon, open-source]
 featured: false
+cover: /assets/images/linux-mint-27-upgrade.svg
+cover_alt: "Linux Mint 27 editorial illustration with a laptop showing a successful upgrade"
 ---
 
 I've been using Linux on and off since the days of SUSE 7.3. I remember the early releases of Ubuntu, the excitement of getting hardware working and the satisfaction of finally sorting out a configuration problem that had taken far longer than it should have.
