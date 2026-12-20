@@ -1,2 +1,40 @@
-# Add photographs with src, alt, caption, album and optional settings.
-[]
+- src: /assets/images/gallery/spring-blossom.jpg
+  alt: "Blossom on flowering branches"
+  caption: "Spring blossom"
+  album: "Nature and wildlife"
+- src: /assets/images/gallery/lion-portrait.jpg
+  alt: "Portrait of a lion"
+  caption: "Lion portrait"
+  album: "Nature and wildlife"
+- src: /assets/images/gallery/blue-jellyfish.jpg
+  alt: "Jellyfish illuminated in blue"
+  caption: "Blue jellyfish"
+  album: "Nature and wildlife"
+- src: /assets/images/gallery/coastal-sunset.jpg
+  alt: "Sunset over the coast"
+  caption: "Coastal sunset"
+  album: "Coastal landscapes"
+- src: /assets/images/gallery/rocky-cove.jpg
+  alt: "Rocky coastline surrounding a cove"
+  caption: "Rocky cove"
+  album: "Coastal landscapes"
+- src: /assets/images/gallery/coastal-arch.jpg
+  alt: "Natural rock arch on the coast"
+  caption: "Coastal arch"
+  album: "Coastal landscapes"
+- src: /assets/images/gallery/waves-from-above.jpg
+  alt: "Overhead view of waves meeting the beach"
+  caption: "Waves from above"
+  album: "From above"
+- src: /assets/images/gallery/woodland-water.jpg
+  alt: "Overhead view of woodland and water"
+  caption: "Woodland water"
+  album: "From above"
+- src: /assets/images/gallery/mind-the-gap.jpg
+  alt: "Train at a railway platform"
+  caption: "Mind the gap"
+  album: "Places and perspectives"
+- src: /assets/images/gallery/light-at-the-end.jpg
+  alt: "View along an underground passage towards the light"
+  caption: "Light at the end"
+  album: "Places and perspectives"
