@@ -60,6 +60,11 @@ I enjoy both film and digital photography. Film offers a slower, more deliberate
 
 You can find some of my photography in the [gallery](/gallery/).
 
+## Gaming
+
+- **PlayStation 5:** My current gaming console.
+- **Grand Theft Auto VI:** What I'm currently playing.
+
 This is a personal list, not a sponsored buying guide. I tend to favour practical tools, open-source software and refurbished hardware where they offer the best value.
 
 </div>
