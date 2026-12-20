@@ -1,32 +1,59 @@
 ---
 layout: default
 title: Uses
-description: Hardware, software and tools behind The Other Tab.
+description: The hardware, Linux software, self-hosted services and everyday tools I use.
 permalink: /uses/
 ---
 <div class="info-page" markdown="1">
 
-<p class="eyebrow">My toolkit</p>
+<p class="eyebrow">My toolkit · Updated December 2026</p>
 
 # Uses.
 
-A living list of the tools and technology behind this blog.
+A living list of the hardware, software and services I use. I'm a big believer in getting good value from technology, making older hardware last and keeping things as simple as possible.
+
+## Computing
+
+- **Lenovo ThinkPad T14s Gen 2:** AMD Ryzen 5, 16GB RAM and a 500GB NVMe SSD. Bought refurbished for £235.
+- **Linux Mint 27 with Cinnamon:** My preferred desktop operating system. I recently upgraded from 22.3 using mintupgrade.
+- **Timeshift:** System snapshots and recovery.
+- **APT and Flatpak:** My preferred ways of installing software.
+- **Git and GitHub:** Version control, personal projects and web development.
+- **Custom backup scripts:** Keeping a record of installed applications and configuration to make rebuilding a Linux installation easier.
+
+Read more about my [Linux Mint 27 upgrade](/articles/linux-mint-27-an-upgrade-that-just-worked/).
+
+## Storage and self-hosting
+
+- **UGREEN NASync DXP2800:** Network storage and a home for self-hosted services.
+- **Docker:** Running services in containers.
+- **Jellyfin:** My self-hosted media library.
+- **AdGuard:** Network-level ad and tracker blocking.
+- **Backblaze:** Off-site backup.
+
+I like the independence that comes with running my own services, although I still see the value in cloud services where they make sense.
 
 ## The blog
 
 - **GitHub Pages:** Static website hosting.
 - **Jekyll:** Turns Markdown articles into web pages.
 - **Porkbun:** Domain registration.
+- **Cloudflare Web Analytics:** Lightweight website analytics.
 - **The Other Tab Article Editor:** A local, private writing workspace.
 
-## Computing and software
+The blog is deliberately lightweight, without advertising or external fonts.
 
-Linux, open-source applications and practical tools are subjects I enjoy exploring.
+## Everyday digital tools
+
+- **ChatGPT:** Coding, research, writing and developing ideas.
+- **Spotify:** Music and podcasts.
+- **Kindle Unlimited:** Reading.
+- **Microsoft 365:** The tools I use professionally in education.
 
 ## Photography and gaming
 
-I'll add details of my equipment, software and favourite tools as this page develops.
+I'll add more details about my equipment and favourite tools as this page develops.
 
-This is a personal list, not a sponsored buying guide.
+This is a personal list, not a sponsored buying guide. I tend to favour practical tools, open-source software and refurbished hardware where they offer the best value.
 
 </div>
